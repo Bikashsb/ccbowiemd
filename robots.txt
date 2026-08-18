@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://carpetcleaningbowiemd.com/sitemap.xml
+Sitemap: https://ccbowie.vercel.app/sitemap.xml
